@@ -1,1 +1,56 @@
-desktop.ini
+# Jekyll / GitHub Pages
+
+# Build output
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+
+# Linux
+*~
+
+# Local configuration
+.env
+.env.local
+.env.*.local
+
+# Node modules (if using npm)
+node_modules/
+
+# Ruby gems
+.bundle/
+vendor/bundle/
+
+# Yarn
+yarn-error.log
+.pnp/
+.pnp.js
+.yarn-integrity
+
+# Local history
+.history/
